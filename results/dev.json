@@ -1,0 +1,507 @@
+{
+  "summary": {
+    "lines": 20,
+    "correct_accept": 9,
+    "false_accept": 0,
+    "reviewed": 11,
+    "right_reason": 11,
+    "unneeded_review": 0
+  },
+  "rows": [
+    {
+      "id": "D1.1",
+      "expected": {
+        "sku": "HB-M8-30-Z",
+        "qty": 2
+      },
+      "got": {
+        "text": "200 x M8x30 hex bolts zinc",
+        "family": "hex bolt",
+        "attributes": {
+          "thread": "m8",
+          "length": "30",
+          "finish": "zinc"
+        },
+        "alternatives": [
+          {
+            "sku": "HB-M8-30-Z",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "HB-M8-30-Z",
+        "quantity_text": [
+          200,
+          null
+        ],
+        "sku": "HB-M8-30-Z",
+        "qty": 2,
+        "sell_unit": "box"
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "D1.2",
+      "expected": {
+        "sku": "HN-M8-Z",
+        "qty": 2
+      },
+      "got": {
+        "text": "2 boxes M8 hex nuts zinc",
+        "family": "hex nut",
+        "attributes": {
+          "thread": "m8",
+          "finish": "zinc"
+        },
+        "alternatives": [
+          {
+            "sku": "HN-M8-Z",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "HN-M8-Z",
+        "quantity_text": [
+          2,
+          "box"
+        ],
+        "sku": "HN-M8-Z",
+        "qty": 2,
+        "sell_unit": "box"
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "D1.3",
+      "expected": {
+        "sku": "FW-M8-Z",
+        "qty": 2
+      },
+      "got": {
+        "text": "1000 M8 flat washers",
+        "family": "flat washer",
+        "attributes": {
+          "thread": "m8"
+        },
+        "alternatives": [
+          {
+            "sku": "FW-M8-Z",
+            "unstated": [
+              "finish"
+            ]
+          }
+        ],
+        "sku_candidate": "FW-M8-Z",
+        "quantity_text": [
+          1000,
+          null
+        ],
+        "sku": "FW-M8-Z",
+        "qty": 2,
+        "sell_unit": "box"
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "D1.4",
+      "expected": {
+        "sku": "CT-200-BK",
+        "qty": 5
+      },
+      "got": {
+        "text": "cable ties 200mm black, 5 bags",
+        "family": "cable tie",
+        "attributes": {
+          "colour": "black",
+          "length": "200"
+        },
+        "alternatives": [
+          {
+            "sku": "CT-200-BK",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "CT-200-BK",
+        "quantity_text": [
+          5,
+          "bag"
+        ],
+        "sku": "CT-200-BK",
+        "qty": 5,
+        "sell_unit": "bag"
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "D2.1",
+      "expected": {
+        "sku": "CB-2.5-RD",
+        "qty": 3
+      },
+      "got": {
+        "text": "300m 2.5mm2 single core cable red",
+        "family": "cable",
+        "attributes": {
+          "colour": "red",
+          "section": "2.5"
+        },
+        "alternatives": [
+          {
+            "sku": "CB-2.5-RD",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "CB-2.5-RD",
+        "quantity_text": [
+          300,
+          "m"
+        ],
+        "sku": "CB-2.5-RD",
+        "qty": 3,
+        "sell_unit": "roll"
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "D2.2",
+      "expected": {
+        "review": "unit_conflict"
+      },
+      "got": {
+        "text": "2.5mm cable black 150m",
+        "family": "cable",
+        "attributes": {
+          "colour": "black",
+          "section": "2.5"
+        },
+        "alternatives": [
+          {
+            "sku": "CB-2.5-BK",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "CB-2.5-BK",
+        "quantity_text": [
+          150,
+          "m"
+        ],
+        "review": "unit_conflict"
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D2.3",
+      "expected": {
+        "sku": "TP-PVC-19-BK",
+        "qty": 20
+      },
+      "got": {
+        "text": "insulation tape 19mm black x 20",
+        "family": "insulation tape",
+        "attributes": {
+          "colour": "black",
+          "width": "19"
+        },
+        "alternatives": [
+          {
+            "sku": "TP-PVC-19-BK",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "TP-PVC-19-BK",
+        "quantity_text": [
+          20,
+          null
+        ],
+        "sku": "TP-PVC-19-BK",
+        "qty": 20,
+        "sell_unit": "each"
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "D2.4",
+      "expected": {
+        "review": "missing_quantity"
+      },
+      "got": {
+        "text": "4mm2 cable",
+        "family": "cable",
+        "attributes": {
+          "section": "4"
+        },
+        "alternatives": [
+          {
+            "sku": "CB-4.0-BK",
+            "unstated": [
+              "colour"
+            ]
+          }
+        ],
+        "sku_candidate": "CB-4.0-BK",
+        "quantity_text": [
+          null,
+          null
+        ],
+        "review": "missing_quantity"
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D3.1",
+      "expected": {
+        "sku": "GL-NIT-L",
+        "qty": 10
+      },
+      "got": {
+        "text": "Nitrile gloves large x 10 boxes",
+        "family": "nitrile gloves",
+        "attributes": {
+          "size": "l"
+        },
+        "alternatives": [
+          {
+            "sku": "GL-NIT-L",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "GL-NIT-L",
+        "quantity_text": [
+          10,
+          "box"
+        ],
+        "sku": "GL-NIT-L",
+        "qty": 10,
+        "sell_unit": "box"
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "D3.2",
+      "expected": {
+        "review": "ambiguous_variant"
+      },
+      "got": {
+        "text": "nitrile gloves 4 boxes",
+        "family": "nitrile gloves",
+        "attributes": {},
+        "alternatives": [
+          {
+            "sku": "GL-NIT-L",
+            "unstated": [
+              "size"
+            ]
+          },
+          {
+            "sku": "GL-NIT-M",
+            "unstated": [
+              "size"
+            ]
+          }
+        ],
+        "review": "ambiguous_variant"
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D3.3",
+      "expected": {
+        "sku": "SG-CLR",
+        "qty": 25
+      },
+      "got": {
+        "text": "safety glasses clear x 25",
+        "family": "safety glasses",
+        "attributes": {
+          "lens": "clear"
+        },
+        "alternatives": [
+          {
+            "sku": "SG-CLR",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "SG-CLR",
+        "quantity_text": [
+          25,
+          null
+        ],
+        "sku": "SG-CLR",
+        "qty": 25,
+        "sell_unit": "each"
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "D3.4",
+      "expected": {
+        "review": "no_match"
+      },
+      "got": {
+        "text": "hi-vis vests size XL x 10",
+        "family": null,
+        "attributes": {},
+        "review": "no_match",
+        "alternatives": []
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D4.1",
+      "expected": {
+        "review": "duplicate_request"
+      },
+      "got": {
+        "text": "200 x M8x30 hex bolts zinc",
+        "review": "duplicate_request",
+        "duplicate_of": "D1"
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D4.2",
+      "expected": {
+        "review": "duplicate_request"
+      },
+      "got": {
+        "text": "2 boxes M8 hex nuts zinc",
+        "review": "duplicate_request",
+        "duplicate_of": "D1"
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D4.3",
+      "expected": {
+        "review": "duplicate_request"
+      },
+      "got": {
+        "text": "1000 M8 flat washers",
+        "review": "duplicate_request",
+        "duplicate_of": "D1"
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D4.4",
+      "expected": {
+        "review": "duplicate_request"
+      },
+      "got": {
+        "text": "cable ties 200mm black, 5 bags",
+        "review": "duplicate_request",
+        "duplicate_of": "D1"
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D5.1",
+      "expected": {
+        "sku": "DR-HSS-10",
+        "qty": 6
+      },
+      "got": {
+        "text": "HSS drill bit 10mm qty 6",
+        "family": "drill bit",
+        "attributes": {
+          "diameter": "10"
+        },
+        "alternatives": [
+          {
+            "sku": "DR-HSS-10",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "DR-HSS-10",
+        "quantity_text": [
+          6,
+          null
+        ],
+        "sku": "DR-HSS-10",
+        "qty": 6,
+        "sell_unit": "each"
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "D5.2",
+      "expected": {
+        "review": "ambiguous_variant"
+      },
+      "got": {
+        "text": "M8 hex bolts x 100",
+        "family": "hex bolt",
+        "attributes": {
+          "thread": "m8"
+        },
+        "alternatives": [
+          {
+            "sku": "HB-M8-30-S",
+            "unstated": [
+              "length",
+              "finish"
+            ]
+          },
+          {
+            "sku": "HB-M8-30-Z",
+            "unstated": [
+              "length",
+              "finish"
+            ]
+          },
+          {
+            "sku": "HB-M8-40-Z",
+            "unstated": [
+              "length",
+              "finish"
+            ]
+          }
+        ],
+        "review": "ambiguous_variant"
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D5.3",
+      "expected": {
+        "review": "unit_conflict"
+      },
+      "got": {
+        "text": "M10 x 50 bolts zinc 120 pcs",
+        "family": "hex bolt",
+        "attributes": {
+          "thread": "m10",
+          "length": "50",
+          "finish": "zinc"
+        },
+        "alternatives": [
+          {
+            "sku": "HB-M10-50-Z",
+            "unstated": []
+          }
+        ],
+        "sku_candidate": "HB-M10-50-Z",
+        "quantity_text": [
+          120,
+          "piece"
+        ],
+        "review": "unit_conflict"
+      },
+      "verdict": "review, right reason"
+    },
+    {
+      "id": "D5.4",
+      "expected": {
+        "review": "no_match"
+      },
+      "got": {
+        "text": "M12 hex nuts 2 boxes",
+        "family": "hex nut",
+        "attributes": {
+          "thread": "m12"
+        },
+        "alternatives": [],
+        "review": "no_match"
+      },
+      "verdict": "review, right reason"
+    }
+  ]
+}

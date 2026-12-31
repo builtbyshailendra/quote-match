@@ -1,0 +1,261 @@
+{
+  "summary": {
+    "lines": 20,
+    "correct_accept": 2,
+    "false_accept": 18,
+    "reviewed": 0,
+    "right_reason": 0,
+    "unneeded_review": 0
+  },
+  "rows": [
+    {
+      "id": "H1.1",
+      "expected": {
+        "sku": "HB-M8-40-Z",
+        "qty": 3
+      },
+      "got": {
+        "text": "M8 x 40 zinc hex bolt - 3 boxes",
+        "sku": "HB-M8-40-Z",
+        "qty": 8
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H1.2",
+      "expected": {
+        "sku": "HN-M10-Z",
+        "qty": 2
+      },
+      "got": {
+        "text": "400 M10 nuts zinc",
+        "sku": "HB-M10-50-Z",
+        "qty": 400
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H1.3",
+      "expected": {
+        "sku": "HB-M8-30-S",
+        "qty": 2
+      },
+      "got": {
+        "text": "stainless M8x30 bolts, 100 off",
+        "sku": "HB-M8-30-S",
+        "qty": 8
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H1.4",
+      "expected": {
+        "review": "no_match"
+      },
+      "got": {
+        "text": "washers M10",
+        "sku": "HB-M10-50-Z",
+        "qty": 10
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H2.1",
+      "expected": {
+        "sku": "CB-4.0-BK",
+        "qty": 2
+      },
+      "got": {
+        "text": "4mm2 black single core 2 rolls",
+        "sku": "CB-2.5-BK",
+        "qty": 4
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H2.2",
+      "expected": {
+        "review": "ambiguous_variant"
+      },
+      "got": {
+        "text": "2.5 mm2 cable 200 m",
+        "sku": "CB-2.5-BK",
+        "qty": 2
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H2.3",
+      "expected": {
+        "sku": "TP-PVC-19-RD",
+        "qty": 12
+      },
+      "got": {
+        "text": "red PVC tape 19mm 12 rolls",
+        "sku": "TP-PVC-19-RD",
+        "qty": 19
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H2.4",
+      "expected": {
+        "review": "unit_conflict"
+      },
+      "got": {
+        "text": "natural cable ties 200mm 250",
+        "sku": "CT-200-NT",
+        "qty": 200
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H3.1",
+      "expected": {
+        "sku": "SG-TNT",
+        "qty": 8
+      },
+      "got": {
+        "text": "tinted safety specs x 8",
+        "sku": "SG-TNT",
+        "qty": 8
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "H3.2",
+      "expected": {
+        "sku": "GL-NIT-M",
+        "qty": 3
+      },
+      "got": {
+        "text": "gloves nitrile medium 3 bx",
+        "sku": "GL-NIT-M",
+        "qty": 3
+      },
+      "verdict": "correct accept"
+    },
+    {
+      "id": "H3.3",
+      "expected": {
+        "review": "missing_quantity"
+      },
+      "got": {
+        "text": "safety glasses",
+        "sku": "SG-CLR",
+        "qty": 1
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H3.4",
+      "expected": {
+        "review": "no_match"
+      },
+      "got": {
+        "text": "ear defenders x 15",
+        "sku": "HB-M8-30-Z",
+        "qty": 15
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H4.1",
+      "expected": {
+        "review": "duplicate_request"
+      },
+      "got": {
+        "text": "M8 x 40 zinc hex bolt - 3 boxes",
+        "sku": "HB-M8-40-Z",
+        "qty": 8
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H4.2",
+      "expected": {
+        "review": "duplicate_request"
+      },
+      "got": {
+        "text": "400 M10 nuts zinc",
+        "sku": "HB-M10-50-Z",
+        "qty": 400
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H4.3",
+      "expected": {
+        "review": "duplicate_request"
+      },
+      "got": {
+        "text": "stainless M8x30 bolts, 100 off",
+        "sku": "HB-M8-30-S",
+        "qty": 8
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H4.4",
+      "expected": {
+        "review": "duplicate_request"
+      },
+      "got": {
+        "text": "washers M10",
+        "sku": "HB-M10-50-Z",
+        "qty": 10
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H5.1",
+      "expected": {
+        "sku": "DR-HSS-8",
+        "qty": 10
+      },
+      "got": {
+        "text": "8mm HSS bits 10 off",
+        "sku": "DR-HSS-10",
+        "qty": 8
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H5.2",
+      "expected": {
+        "sku": "CT-300-BK",
+        "qty": 2
+      },
+      "got": {
+        "text": "cable ties black 300 mm x 2 bags",
+        "sku": "CT-300-BK",
+        "qty": 300
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H5.3",
+      "expected": {
+        "review": "ambiguous_variant"
+      },
+      "got": {
+        "text": "cable ties black 4 bags",
+        "sku": "CB-4.0-BK",
+        "qty": 4
+      },
+      "verdict": "FALSE ACCEPT"
+    },
+    {
+      "id": "H5.4",
+      "expected": {
+        "review": "no_match"
+      },
+      "got": {
+        "text": "6mm drill bit x 5",
+        "sku": "DR-HSS-8",
+        "qty": 6
+      },
+      "verdict": "FALSE ACCEPT"
+    }
+  ]
+}
