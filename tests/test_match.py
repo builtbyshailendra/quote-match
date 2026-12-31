@@ -43,3 +43,17 @@ class Match(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AfterHeldBackRun(unittest.TestCase):
+    """Added after the first held-back run. These lines are now development cases."""
+
+    def test_single_core_names_the_cable(self):
+        self.assertEqual(match.decide("4mm2 black single core 2 rolls")["sku"], "CB-4.0-BK")
+
+    def test_a_roll_of_tape_is_one_item(self):
+        self.assertEqual(match.decide("red PVC tape 19mm 12 rolls")["qty"], 12)
+
+    def test_common_abbreviations(self):
+        self.assertEqual(match.decide("gloves nitrile medium 3 bx")["qty"], 3)
+        self.assertEqual(match.decide("tinted safety specs x 8")["sku"], "SG-TNT")

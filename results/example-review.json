@@ -1,0 +1,31 @@
+{
+  "text": "M8 hex bolts x 100",
+  "family": "hex bolt",
+  "attributes": {
+    "thread": "m8"
+  },
+  "alternatives": [
+    {
+      "sku": "HB-M8-30-S",
+      "unstated": [
+        "length",
+        "finish"
+      ]
+    },
+    {
+      "sku": "HB-M8-30-Z",
+      "unstated": [
+        "length",
+        "finish"
+      ]
+    },
+    {
+      "sku": "HB-M8-40-Z",
+      "unstated": [
+        "length",
+        "finish"
+      ]
+    }
+  ],
+  "review": "ambiguous_variant"
+}

@@ -17,11 +17,11 @@ CATALOG = json.loads((ROOT / "data" / "catalog.json").read_text())
 FAMILIES = [  # longest phrase first, so "cable tie" wins over "cable"
     ("cable tie", r"cable ?ties?"), ("insulation tape", r"\btape\b"), ("flat washer", r"washers?"),
     ("hex bolt", r"\bbolts?\b"), ("hex nut", r"\bnuts?\b"), ("nitrile gloves", r"\bgloves?\b"),
-    ("drill bit", r"\bdrill bits?\b|\bbits?\b"), ("safety glasses", r"\bglasses\b"), ("cable", r"\bcable\b"),
+    ("drill bit", r"\bdrill bits?\b|\bbits?\b"), ("safety glasses", r"\bglasses\b|\bspecs\b"), ("cable", r"\bcable\b|\bsingle core\b"),
 ]
 COLOURS = ["black", "red", "natural"]
 SIZES = {"small": "s", "medium": "m", "large": "l"}
-SELL_WORDS = {"box": "box", "boxes": "box", "bag": "bag", "bags": "bag", "roll": "roll", "rolls": "roll"}
+SELL_WORDS = {"box": "box", "boxes": "box", "bx": "box", "bag": "bag", "bags": "bag", "roll": "roll", "rolls": "roll"}
 PIECE_WORDS = {"pcs", "pieces", "off", "each", "units"}
 
 
@@ -68,7 +68,7 @@ def quantity(text, attrs):
         spans += [m.span() for m in re.finditer(pattern, text)]
     def free(m):
         return not any(s <= m.start() < e for s, e in spans)
-    for m in re.finditer(r"(\d+)\s*(boxes|box|bags|bag|rolls|roll|pcs|pieces|off|each|units|m)\b", text):
+    for m in re.finditer(r"(\d+)\s*(boxes|box|bx|bags|bag|rolls|roll|pcs|pieces|off|each|units|m)\b", text):
         if free(m):
             word = m.group(2)
             return int(m.group(1)), SELL_WORDS.get(word, "m" if word == "m" else "piece")
@@ -113,6 +113,8 @@ def decide(line):
     trace.update(sku_candidate=sku, quantity_text=[number, unit])
     if number is None:
         return {**trace, "review": "missing_quantity"}
+    if unit == "roll" and item["family"] == "insulation tape":
+        unit = "each"  # tape is sold by the roll, one roll per item
     if unit == item["sell_unit"] or (unit is None and item["pack"] == 1) or (unit == "piece" and item["pack"] == 1):
         return {**trace, "sku": sku, "qty": number, "sell_unit": item["sell_unit"]}
     if unit in ("piece", "m", None) and (unit != "m" or item.get("base_unit") == "m"):
