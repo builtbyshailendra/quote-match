@@ -1,0 +1,170 @@
+{
+ "note": "Held-back requests. Written 31 Dec 2026 together with dev.json, before any matching code. Not looked at while building; scored once after the code was frozen.",
+ "requests": [
+  {
+   "id": "H1",
+   "from": "stores@calderbuild.example",
+   "subject": "Pricing request",
+   "lines": [
+    {
+     "text": "M8 x 40 zinc hex bolt - 3 boxes",
+     "expected": {
+      "sku": "HB-M8-40-Z",
+      "qty": 3
+     }
+    },
+    {
+     "text": "400 M10 nuts zinc",
+     "expected": {
+      "sku": "HN-M10-Z",
+      "qty": 2
+     }
+    },
+    {
+     "text": "stainless M8x30 bolts, 100 off",
+     "expected": {
+      "sku": "HB-M8-30-S",
+      "qty": 2
+     }
+    },
+    {
+     "text": "washers M10",
+     "expected": {
+      "review": "no_match"
+     }
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "from": "pm@sparkline.example",
+   "subject": "cable",
+   "lines": [
+    {
+     "text": "4mm2 black single core 2 rolls",
+     "expected": {
+      "sku": "CB-4.0-BK",
+      "qty": 2
+     }
+    },
+    {
+     "text": "2.5 mm2 cable 200 m",
+     "expected": {
+      "review": "ambiguous_variant"
+     }
+    },
+    {
+     "text": "red PVC tape 19mm 12 rolls",
+     "expected": {
+      "sku": "TP-PVC-19-RD",
+      "qty": 12
+     }
+    },
+    {
+     "text": "natural cable ties 200mm 250",
+     "expected": {
+      "review": "unit_conflict"
+     }
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "from": "hse@quaysidepack.example",
+   "subject": "glasses and gloves",
+   "lines": [
+    {
+     "text": "tinted safety specs x 8",
+     "expected": {
+      "sku": "SG-TNT",
+      "qty": 8
+     }
+    },
+    {
+     "text": "gloves nitrile medium 3 bx",
+     "expected": {
+      "sku": "GL-NIT-M",
+      "qty": 3
+     }
+    },
+    {
+     "text": "safety glasses",
+     "expected": {
+      "review": "missing_quantity"
+     }
+    },
+    {
+     "text": "ear defenders x 15",
+     "expected": {
+      "review": "no_match"
+     }
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "from": "stores@calderbuild.example",
+   "subject": "Pricing request",
+   "duplicate_of": "H1",
+   "lines": [
+    {
+     "text": "M8 x 40 zinc hex bolt - 3 boxes",
+     "expected": {
+      "review": "duplicate_request"
+     }
+    },
+    {
+     "text": "400 M10 nuts zinc",
+     "expected": {
+      "review": "duplicate_request"
+     }
+    },
+    {
+     "text": "stainless M8x30 bolts, 100 off",
+     "expected": {
+      "review": "duplicate_request"
+     }
+    },
+    {
+     "text": "washers M10",
+     "expected": {
+      "review": "duplicate_request"
+     }
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "from": "workshop@tidemill.example",
+   "subject": "drill bits",
+   "lines": [
+    {
+     "text": "8mm HSS bits 10 off",
+     "expected": {
+      "sku": "DR-HSS-8",
+      "qty": 10
+     }
+    },
+    {
+     "text": "cable ties black 300 mm x 2 bags",
+     "expected": {
+      "sku": "CT-300-BK",
+      "qty": 2
+     }
+    },
+    {
+     "text": "cable ties black 4 bags",
+     "expected": {
+      "review": "ambiguous_variant"
+     }
+    },
+    {
+     "text": "6mm drill bit x 5",
+     "expected": {
+      "review": "no_match"
+     }
+    }
+   ]
+  }
+ ]
+}

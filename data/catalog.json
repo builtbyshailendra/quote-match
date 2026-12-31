@@ -1,0 +1,23 @@
+[
+ {"sku": "HB-M8-30-Z", "name": "Hex bolt M8 x 30 zinc plated", "family": "hex bolt", "attrs": {"thread": "m8", "length": "30", "finish": "zinc"}, "sell_unit": "box", "pack": 100},
+ {"sku": "HB-M8-40-Z", "name": "Hex bolt M8 x 40 zinc plated", "family": "hex bolt", "attrs": {"thread": "m8", "length": "40", "finish": "zinc"}, "sell_unit": "box", "pack": 100},
+ {"sku": "HB-M8-30-S", "name": "Hex bolt M8 x 30 stainless A2", "family": "hex bolt", "attrs": {"thread": "m8", "length": "30", "finish": "stainless"}, "sell_unit": "box", "pack": 50},
+ {"sku": "HB-M10-50-Z", "name": "Hex bolt M10 x 50 zinc plated", "family": "hex bolt", "attrs": {"thread": "m10", "length": "50", "finish": "zinc"}, "sell_unit": "box", "pack": 50},
+ {"sku": "HN-M8-Z", "name": "Hex nut M8 zinc plated", "family": "hex nut", "attrs": {"thread": "m8", "finish": "zinc"}, "sell_unit": "box", "pack": 200},
+ {"sku": "HN-M10-Z", "name": "Hex nut M10 zinc plated", "family": "hex nut", "attrs": {"thread": "m10", "finish": "zinc"}, "sell_unit": "box", "pack": 200},
+ {"sku": "FW-M8-Z", "name": "Flat washer M8 zinc plated", "family": "flat washer", "attrs": {"thread": "m8", "finish": "zinc"}, "sell_unit": "box", "pack": 500},
+ {"sku": "CB-2.5-BK", "name": "Cable single core 2.5 mm2 black", "family": "cable", "attrs": {"section": "2.5", "colour": "black"}, "sell_unit": "roll", "pack": 100, "base_unit": "m"},
+ {"sku": "CB-2.5-RD", "name": "Cable single core 2.5 mm2 red", "family": "cable", "attrs": {"section": "2.5", "colour": "red"}, "sell_unit": "roll", "pack": 100, "base_unit": "m"},
+ {"sku": "CB-4.0-BK", "name": "Cable single core 4 mm2 black", "family": "cable", "attrs": {"section": "4", "colour": "black"}, "sell_unit": "roll", "pack": 100, "base_unit": "m"},
+ {"sku": "CT-200-BK", "name": "Cable tie 200 mm black", "family": "cable tie", "attrs": {"length": "200", "colour": "black"}, "sell_unit": "bag", "pack": 100},
+ {"sku": "CT-300-BK", "name": "Cable tie 300 mm black", "family": "cable tie", "attrs": {"length": "300", "colour": "black"}, "sell_unit": "bag", "pack": 100},
+ {"sku": "CT-200-NT", "name": "Cable tie 200 mm natural", "family": "cable tie", "attrs": {"length": "200", "colour": "natural"}, "sell_unit": "bag", "pack": 100},
+ {"sku": "GL-NIT-M", "name": "Nitrile gloves size M", "family": "nitrile gloves", "attrs": {"size": "m"}, "sell_unit": "box", "pack": 100},
+ {"sku": "GL-NIT-L", "name": "Nitrile gloves size L", "family": "nitrile gloves", "attrs": {"size": "l"}, "sell_unit": "box", "pack": 100},
+ {"sku": "TP-PVC-19-BK", "name": "PVC insulation tape 19 mm black", "family": "insulation tape", "attrs": {"width": "19", "colour": "black"}, "sell_unit": "each", "pack": 1},
+ {"sku": "TP-PVC-19-RD", "name": "PVC insulation tape 19 mm red", "family": "insulation tape", "attrs": {"width": "19", "colour": "red"}, "sell_unit": "each", "pack": 1},
+ {"sku": "DR-HSS-8", "name": "HSS drill bit 8 mm", "family": "drill bit", "attrs": {"diameter": "8"}, "sell_unit": "each", "pack": 1},
+ {"sku": "DR-HSS-10", "name": "HSS drill bit 10 mm", "family": "drill bit", "attrs": {"diameter": "10"}, "sell_unit": "each", "pack": 1},
+ {"sku": "SG-CLR", "name": "Safety glasses clear lens", "family": "safety glasses", "attrs": {"lens": "clear"}, "sell_unit": "each", "pack": 1},
+ {"sku": "SG-TNT", "name": "Safety glasses tinted lens", "family": "safety glasses", "attrs": {"lens": "tinted"}, "sell_unit": "each", "pack": 1}
+]

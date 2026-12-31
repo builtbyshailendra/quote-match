@@ -1,0 +1,170 @@
+{
+ "note": "Development requests. Written 31 Dec 2026 before any matching code. All companies and addresses are invented (.example).",
+ "requests": [
+  {
+   "id": "D1",
+   "from": "buyer@harbourfit.example",
+   "subject": "Quote please",
+   "lines": [
+    {
+     "text": "200 x M8x30 hex bolts zinc",
+     "expected": {
+      "sku": "HB-M8-30-Z",
+      "qty": 2
+     }
+    },
+    {
+     "text": "2 boxes M8 hex nuts zinc",
+     "expected": {
+      "sku": "HN-M8-Z",
+      "qty": 2
+     }
+    },
+    {
+     "text": "1000 M8 flat washers",
+     "expected": {
+      "sku": "FW-M8-Z",
+      "qty": 2
+     }
+    },
+    {
+     "text": "cable ties 200mm black, 5 bags",
+     "expected": {
+      "sku": "CT-200-BK",
+      "qty": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "from": "ops@lumenworks.example",
+   "subject": "RFQ electrical",
+   "lines": [
+    {
+     "text": "300m 2.5mm2 single core cable red",
+     "expected": {
+      "sku": "CB-2.5-RD",
+      "qty": 3
+     }
+    },
+    {
+     "text": "2.5mm cable black 150m",
+     "expected": {
+      "review": "unit_conflict"
+     }
+    },
+    {
+     "text": "insulation tape 19mm black x 20",
+     "expected": {
+      "sku": "TP-PVC-19-BK",
+      "qty": 20
+     }
+    },
+    {
+     "text": "4mm2 cable",
+     "expected": {
+      "review": "missing_quantity"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "from": "site@northgate.example",
+   "subject": "PPE",
+   "lines": [
+    {
+     "text": "Nitrile gloves large x 10 boxes",
+     "expected": {
+      "sku": "GL-NIT-L",
+      "qty": 10
+     }
+    },
+    {
+     "text": "nitrile gloves 4 boxes",
+     "expected": {
+      "review": "ambiguous_variant"
+     }
+    },
+    {
+     "text": "safety glasses clear x 25",
+     "expected": {
+      "sku": "SG-CLR",
+      "qty": 25
+     }
+    },
+    {
+     "text": "hi-vis vests size XL x 10",
+     "expected": {
+      "review": "no_match"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "from": "buyer@harbourfit.example",
+   "subject": "Quote please",
+   "duplicate_of": "D1",
+   "lines": [
+    {
+     "text": "200 x M8x30 hex bolts zinc",
+     "expected": {
+      "review": "duplicate_request"
+     }
+    },
+    {
+     "text": "2 boxes M8 hex nuts zinc",
+     "expected": {
+      "review": "duplicate_request"
+     }
+    },
+    {
+     "text": "1000 M8 flat washers",
+     "expected": {
+      "review": "duplicate_request"
+     }
+    },
+    {
+     "text": "cable ties 200mm black, 5 bags",
+     "expected": {
+      "review": "duplicate_request"
+     }
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "from": "maint@riverbend.example",
+   "subject": "bits and bolts",
+   "lines": [
+    {
+     "text": "HSS drill bit 10mm qty 6",
+     "expected": {
+      "sku": "DR-HSS-10",
+      "qty": 6
+     }
+    },
+    {
+     "text": "M8 hex bolts x 100",
+     "expected": {
+      "review": "ambiguous_variant"
+     }
+    },
+    {
+     "text": "M10 x 50 bolts zinc 120 pcs",
+     "expected": {
+      "review": "unit_conflict"
+     }
+    },
+    {
+     "text": "M12 hex nuts 2 boxes",
+     "expected": {
+      "review": "no_match"
+     }
+    }
+   ]
+  }
+ ]
+}
