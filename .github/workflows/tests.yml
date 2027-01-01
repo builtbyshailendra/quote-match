@@ -13,3 +13,5 @@ jobs:
       - run: python -m unittest -v
       - run: python match.py data/dev.json
       - run: python match.py data/holdout.json
+      - run: python scan/read.py --check
+      - run: python scan/read.py --check --set holdout

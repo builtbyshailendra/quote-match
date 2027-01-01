@@ -43,10 +43,42 @@ The first run missed "single core" as a cable, a roll of tape as one item, "bx" 
 
 What matters for a distributor is the false-accept column. A wrong item that reaches a quote costs more than a line a person has to read.
 
+## Scanned requests: every accepted line points at its row
+
+A faint scan can drop a quantity, and a reader that pairs columns in the order the OCR engine emits them moves the next row's quantity up. The line still looks plausible and the matcher accepts it. `scan/` adds a reader that rebuilds rows from where the words sit on the page, straightened by the header, and accepts a line only when:
+
+- its item words and its quantity words sit on the same row,
+- no digit was read with less than 0.80 confidence, and
+- any unsure word without a digit changes nothing: the line gives the same item and quantity with it taken out.
+
+Every accepted line keeps the page and the two boxes it came from. The matcher is `match.decide`, unchanged. [docs/scan.html](docs/scan.html) shows it: click a proposed line to light up its item and quantity on the scan, and switch to a poor scan to see where a person takes over.
+
+The pages are synthetic: two-column requests drawn with Pillow, with every word's box saved before any OCR runs. Six scans per set: two clean, a faint quantity, one rotated, one blurred (a 6 that can read as an 8), and a control where the engine emits two quantity lines in each other's place. Row 1 on every page is an exact catalog name, to catch a reader that sends too much to a person. Tokens come from two places: scripted from the saved boxes, and from Tesseract 5.3.4 on the same images.
+
+Held-back pages were written after the rules were set and run once (commit 61eb48e). First run, 36 rows per reader:
+
+| Tokens | Reader | Right accepts | Wrong accepts | To a person | Accepts pointing at the right row |
+|---|---|---:|---:|---:|---:|
+| Scripted | rows by position | 31 | **0** | 5 | 31 of 31 |
+| Scripted | pair by order (control) | 25 | **3** | 8 | 26 of 28 |
+| Tesseract | rows by position | 21 | **0** | 15 | 21 of 21 |
+| Tesseract | pair by order (control) | 28 | 0 | 8 | 28 of 28 |
+| Typed text, no scan | matcher alone | 33 | 0 | 3 | — |
+
+By scan type, the control's three wrong accepts are one each on the faint quantity, the blurred 6 read as 8, and the swapped order. The row reader sent all three to a person.
+
+What this costs: on Tesseract the row reader sent 15 of 36 rows to a person, against 8 for the control. Seven of those 15 were read correctly, but a digit such as "10mm" came back below 0.80 confidence. Tesseract kept each row as one line on these pages, so the control had nothing to pair wrongly there; the control only fails when an engine emits the columns separately, as the scripted tokens do. At 0.70 the row reader would have taken 3 more Tesseract lines with no wrong accepts in this set; the threshold stays at 0.80 because that was seen only after the run. Development pages: `results/scan-dev.json`.
+
+```sh
+python scan/read.py --set holdout              # re-score the recorded tokens (no packages)
+python scan/read.py --set holdout --scan H2    # one scan, row by row
+python scan/render.py holdout && python scan/tokens.py tesseract holdout   # redraw and re-OCR (Pillow, tesseract)
+```
+
 ## Limits
 
 - 21 products, 40 request lines, one writer. This shows the method, not real accuracy.
-- Text only. Scanned PDFs would need text extraction first; doc-intake-pipeline does that part for invoices.
+- Scans: 12 synthetic pages in one two-column layout, one font, one OCR engine. A page without an Item and Qty header goes to a person whole. A confident misread digit that still converts to whole boxes would not be caught; only a low confidence or a pack-size conflict stops it.
 - Rules, not a model. Every new abbreviation is a code change with a test.
 - No prices, stock or customer history, and no rounding decisions. Those stay with a person.
 

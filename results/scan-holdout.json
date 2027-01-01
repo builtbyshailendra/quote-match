@@ -1,0 +1,3844 @@
+{
+ "min_conf": 0.8,
+ "scans": {
+  "H1": {
+   "type": "clean",
+   "page": "P5",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        80,
+        225,
+        572.65625,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        970.53125,
+        248
+       ],
+       "low": [],
+       "sku": "CB-2.5-BK",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        80,
+        305,
+        439.59375,
+        328
+       ],
+       "qty_box": [
+        880,
+        305,
+        980.53125,
+        334
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 rolls",
+       "item_box": [
+        80,
+        385,
+        313.0625,
+        414
+       ],
+       "qty_box": [
+        880,
+        385,
+        970.53125,
+        408
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 6,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        80,
+        465,
+        317.0625,
+        488
+       ],
+       "qty_box": [
+        880,
+        466,
+        937,
+        488
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 10mm | 5",
+       "item_box": [
+        80,
+        545,
+        307.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        546,
+        899,
+        568
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        80,
+        625,
+        407.0625,
+        654
+       ],
+       "qty_box": [
+        880,
+        625,
+        995.53125,
+        648
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        80,
+        225,
+        572.65625,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        970.53125,
+        248
+       ],
+       "low": [],
+       "sku": "CB-2.5-BK",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        80,
+        305,
+        439.59375,
+        328
+       ],
+       "qty_box": [
+        880,
+        305,
+        980.53125,
+        334
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 rolls",
+       "item_box": [
+        80,
+        385,
+        313.0625,
+        414
+       ],
+       "qty_box": [
+        880,
+        385,
+        970.53125,
+        408
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 6,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        80,
+        465,
+        317.0625,
+        488
+       ],
+       "qty_box": [
+        880,
+        466,
+        937,
+        488
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 10mm | 5",
+       "item_box": [
+        80,
+        545,
+        307.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        546,
+        899,
+        568
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        80,
+        625,
+        407.0625,
+        654
+       ],
+       "qty_box": [
+        880,
+        625,
+        995.53125,
+        648
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 0,
+      "review": 2,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 4,
+      "needed_review": 1,
+      "read_right_but_reviewed": 1
+     },
+     "info": {
+      "angle": 0.07
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        82,
+        225,
+        571,
+        254
+       ],
+       "qty_box": [
+        882,
+        225,
+        969,
+        248
+       ],
+       "low": [],
+       "sku": "CB-2.5-BK",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        82,
+        305,
+        438,
+        328
+       ],
+       "qty_box": [
+        882,
+        305,
+        979,
+        334
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 rolls",
+       "item_box": [
+        81,
+        385,
+        309,
+        414
+       ],
+       "qty_box": [
+        882,
+        385,
+        969,
+        408
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 6,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        83,
+        465,
+        315,
+        488
+       ],
+       "qty_box": [
+        883,
+        466,
+        935,
+        488
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 10mm | 5",
+       "item_box": [
+        82,
+        545,
+        305,
+        568
+       ],
+       "qty_box": [
+        882,
+        546,
+        896,
+        568
+       ],
+       "low": [
+        "10mm"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 5,
+       "verdict": "review"
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        83,
+        625,
+        404,
+        654
+       ],
+       "qty_box": [
+        882,
+        625,
+        994,
+        648
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        82,
+        225,
+        571,
+        254
+       ],
+       "qty_box": [
+        882,
+        225,
+        969,
+        248
+       ],
+       "low": [],
+       "sku": "CB-2.5-BK",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        82,
+        305,
+        438,
+        328
+       ],
+       "qty_box": [
+        882,
+        305,
+        979,
+        334
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 rolls",
+       "item_box": [
+        81,
+        385,
+        309,
+        414
+       ],
+       "qty_box": [
+        882,
+        385,
+        969,
+        408
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 6,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        83,
+        465,
+        315,
+        488
+       ],
+       "qty_box": [
+        883,
+        466,
+        935,
+        488
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 10mm | 5",
+       "item_box": [
+        82,
+        545,
+        305,
+        568
+       ],
+       "qty_box": [
+        882,
+        546,
+        896,
+        568
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        83,
+        625,
+        404,
+        654
+       ],
+       "qty_box": [
+        882,
+        625,
+        994,
+        648
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    }
+   }
+  },
+  "H2": {
+   "type": "faint",
+   "page": "P6",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        445.125,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc",
+       "item_box": [
+        80,
+        305,
+        333.0625,
+        328
+       ],
+       "qty_box": null,
+       "low": [],
+       "review": "quantity_unreadable",
+       "truth_row": 2,
+       "verdict": "review"
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        80,
+        385,
+        264.0625,
+        408
+       ],
+       "qty_box": [
+        880,
+        385,
+        995.53125,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        80,
+        465,
+        378.0625,
+        494
+       ],
+       "qty_box": [
+        880,
+        466,
+        918,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        80,
+        545,
+        350.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        545,
+        980.53125,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        357.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 1,
+      "wrong_accept": 1,
+      "review": 4,
+      "unneeded_review": 4,
+      "accepts_with_right_evidence": 1,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        445.125,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc | 2 boxes",
+       "item_box": [
+        80,
+        305,
+        333.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        385,
+        995.53125,
+        408
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "WRONG ACCEPT",
+       "evidence_ok": false
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 12",
+       "item_box": [
+        80,
+        385,
+        264.0625,
+        408
+       ],
+       "qty_box": [
+        880,
+        466,
+        918,
+        488
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 3,
+       "verdict": "review"
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 4 bags",
+       "item_box": [
+        80,
+        465,
+        378.0625,
+        494
+       ],
+       "qty_box": [
+        880,
+        545,
+        980.53125,
+        574
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 2 rolls",
+       "item_box": [
+        80,
+        545,
+        350.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 5,
+       "verdict": "review"
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black",
+       "item_box": [
+        80,
+        625,
+        357.0625,
+        648
+       ],
+       "qty_box": null,
+       "low": [],
+       "review": "missing_quantity",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 0,
+      "review": 2,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 4,
+      "needed_review": 1,
+      "read_right_but_reviewed": 1
+     },
+     "info": {
+      "angle": 0.07
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        442,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc",
+       "item_box": [
+        83,
+        305,
+        331,
+        328
+       ],
+       "qty_box": null,
+       "low": [],
+       "review": "quantity_unreadable",
+       "truth_row": 2,
+       "verdict": "review"
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        83,
+        385,
+        263,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        994,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        82,
+        465,
+        376,
+        494
+       ],
+       "qty_box": [
+        883,
+        466,
+        915,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        82,
+        545,
+        347,
+        568
+       ],
+       "qty_box": [
+        881,
+        545,
+        979,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        356,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [
+        "4mm2"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        442,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        83,
+        385,
+        263,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        994,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        82,
+        465,
+        376,
+        494
+       ],
+       "qty_box": [
+        883,
+        466,
+        915,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        82,
+        545,
+        347,
+        568
+       ],
+       "qty_box": [
+        881,
+        545,
+        979,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        356,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "M8x40 bolts zinc",
+       "item_box": [
+        83,
+        305,
+        331,
+        328
+       ],
+       "qty_box": null,
+       "low": [],
+       "review": "missing_quantity",
+       "truth_row": 2,
+       "verdict": "review"
+      }
+     ]
+    }
+   }
+  },
+  "H3": {
+   "type": "rotated",
+   "page": "P5",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 2.71
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        86,
+        202,
+        579,
+        246
+       ],
+       "qty_box": [
+        886,
+        237,
+        977,
+        263
+       ],
+       "low": [],
+       "sku": "CB-2.5-BK",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        83,
+        282,
+        443,
+        320
+       ],
+       "qty_box": [
+        882,
+        317,
+        983,
+        350
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 rolls",
+       "item_box": [
+        79,
+        363,
+        313,
+        395
+       ],
+       "qty_box": [
+        879,
+        397,
+        970,
+        423
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 6,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        76,
+        442,
+        314,
+        475
+       ],
+       "qty_box": [
+        875,
+        477,
+        933,
+        502
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 10mm | 5",
+       "item_box": [
+        72,
+        521,
+        300,
+        554
+       ],
+       "qty_box": [
+        872,
+        557,
+        891,
+        580
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        69,
+        601,
+        397,
+        639
+       ],
+       "qty_box": [
+        868,
+        637,
+        984,
+        664
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        86,
+        202,
+        579,
+        246
+       ],
+       "qty_box": [
+        886,
+        237,
+        977,
+        263
+       ],
+       "low": [],
+       "sku": "CB-2.5-BK",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        83,
+        282,
+        443,
+        320
+       ],
+       "qty_box": [
+        882,
+        317,
+        983,
+        350
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 rolls",
+       "item_box": [
+        79,
+        363,
+        313,
+        395
+       ],
+       "qty_box": [
+        879,
+        397,
+        970,
+        423
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 6,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        76,
+        442,
+        314,
+        475
+       ],
+       "qty_box": [
+        875,
+        477,
+        933,
+        502
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 10mm | 5",
+       "item_box": [
+        72,
+        521,
+        300,
+        554
+       ],
+       "qty_box": [
+        872,
+        557,
+        891,
+        580
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        69,
+        601,
+        397,
+        639
+       ],
+       "qty_box": [
+        868,
+        637,
+        984,
+        664
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 3,
+      "wrong_accept": 0,
+      "review": 3,
+      "unneeded_review": 2,
+      "accepts_with_right_evidence": 3,
+      "needed_review": 1,
+      "read_right_but_reviewed": 1
+     },
+     "info": {
+      "angle": 2.56
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        88,
+        203,
+        577,
+        246
+       ],
+       "qty_box": [
+        888,
+        238,
+        975,
+        263
+       ],
+       "low": [
+        "mm2"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 1,
+       "verdict": "review"
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        85,
+        283,
+        441,
+        320
+       ],
+       "qty_box": [
+        884,
+        318,
+        981,
+        349
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 rolls",
+       "item_box": [
+        81,
+        364,
+        309,
+        394
+       ],
+       "qty_box": [
+        881,
+        398,
+        968,
+        423
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 6,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        79,
+        442,
+        311,
+        474
+       ],
+       "qty_box": [
+        879,
+        478,
+        931,
+        501
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits LOmm | 5",
+       "item_box": [
+        74,
+        522,
+        297,
+        554
+       ],
+       "qty_box": [
+        874,
+        557,
+        888,
+        580
+       ],
+       "low": [
+        "LOmm"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 5,
+       "verdict": "review"
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        71,
+        602,
+        393,
+        638
+       ],
+       "qty_box": [
+        870,
+        637,
+        982,
+        664
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 0,
+      "review": 2,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 4,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        88,
+        203,
+        577,
+        246
+       ],
+       "qty_box": [
+        888,
+        238,
+        975,
+        263
+       ],
+       "low": [],
+       "sku": "CB-2.5-BK",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        85,
+        283,
+        441,
+        320
+       ],
+       "qty_box": [
+        884,
+        318,
+        981,
+        349
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 rolls",
+       "item_box": [
+        81,
+        364,
+        309,
+        394
+       ],
+       "qty_box": [
+        881,
+        398,
+        968,
+        423
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 6,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        79,
+        442,
+        311,
+        474
+       ],
+       "qty_box": [
+        879,
+        478,
+        931,
+        501
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits LOmm | 5",
+       "item_box": [
+        74,
+        522,
+        297,
+        554
+       ],
+       "qty_box": [
+        874,
+        557,
+        888,
+        580
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 5,
+       "verdict": "review"
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        71,
+        602,
+        393,
+        638
+       ],
+       "qty_box": [
+        870,
+        637,
+        982,
+        664
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    }
+   }
+  },
+  "H4": {
+   "type": "poor",
+   "page": "P5",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 0,
+      "review": 2,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 4,
+      "needed_review": 2,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        80,
+        225,
+        572.65625,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        970.53125,
+        248
+       ],
+       "low": [],
+       "sku": "CB-2.5-BK",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        80,
+        305,
+        439.59375,
+        328
+       ],
+       "qty_box": [
+        880,
+        305,
+        980.53125,
+        334
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 8 rolls",
+       "item_box": [
+        80,
+        385,
+        313.0625,
+        414
+       ],
+       "qty_box": [
+        880,
+        385,
+        970.53125,
+        408
+       ],
+       "low": [
+        "8",
+        "rolls"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 3,
+       "verdict": "review"
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        80,
+        465,
+        317.0625,
+        488
+       ],
+       "qty_box": [
+        880,
+        466,
+        937,
+        488
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 10mm | 5",
+       "item_box": [
+        80,
+        545,
+        307.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        546,
+        899,
+        568
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        80,
+        625,
+        407.0625,
+        654
+       ],
+       "qty_box": [
+        880,
+        625,
+        995.53125,
+        648
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 1,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 rolls",
+       "item_box": [
+        80,
+        225,
+        572.65625,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        970.53125,
+        248
+       ],
+       "low": [],
+       "sku": "CB-2.5-BK",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        80,
+        305,
+        439.59375,
+        328
+       ],
+       "qty_box": [
+        880,
+        305,
+        980.53125,
+        334
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 8 rolls",
+       "item_box": [
+        80,
+        385,
+        313.0625,
+        414
+       ],
+       "qty_box": [
+        880,
+        385,
+        970.53125,
+        408
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 8,
+       "truth_row": 3,
+       "verdict": "WRONG ACCEPT",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        80,
+        465,
+        317.0625,
+        488
+       ],
+       "qty_box": [
+        880,
+        466,
+        937,
+        488
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 10mm | 5",
+       "item_box": [
+        80,
+        545,
+        307.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        546,
+        899,
+        568
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        80,
+        625,
+        407.0625,
+        654
+       ],
+       "qty_box": [
+        880,
+        625,
+        995.53125,
+        648
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 0,
+      "wrong_accept": 0,
+      "review": 6,
+      "unneeded_review": 4,
+      "accepts_with_right_evidence": 0,
+      "needed_review": 2,
+      "read_right_but_reviewed": 2
+     },
+     "info": {
+      "angle": -0.54
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 roils \u00a9",
+       "item_box": [
+        81,
+        205,
+        570,
+        263
+       ],
+       "qty_box": [
+        882,
+        224,
+        993,
+        249
+       ],
+       "low": [
+        "mm2",
+        "roils",
+        "\u00a9"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 1,
+       "verdict": "review"
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        80,
+        296,
+        437,
+        330
+       ],
+       "qty_box": [
+        881,
+        305,
+        980,
+        335
+       ],
+       "low": [
+        "black",
+        "2",
+        "bags"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 2,
+       "verdict": "review"
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 roms",
+       "item_box": [
+        80,
+        366,
+        313,
+        418
+       ],
+       "qty_box": [
+        880,
+        386,
+        969,
+        409
+       ],
+       "low": [
+        "roms"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 3,
+       "verdict": "review"
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        82,
+        431,
+        316,
+        501
+       ],
+       "qty_box": [
+        883,
+        465,
+        936,
+        489
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 1Omm | 5",
+       "item_box": [
+        80,
+        545,
+        306,
+        569
+       ],
+       "qty_box": [
+        881,
+        544,
+        897,
+        569
+       ],
+       "low": [
+        "1Omm"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 5,
+       "verdict": "review"
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        82,
+        625,
+        405,
+        655
+       ],
+       "qty_box": [
+        872,
+        621,
+        995,
+        650
+       ],
+       "low": [
+        "2"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 2,
+      "wrong_accept": 0,
+      "review": 4,
+      "unneeded_review": 2,
+      "accepts_with_right_evidence": 2,
+      "needed_review": 2,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Cable single core 2.5 mm2 black | 3 roils \u00a9",
+       "item_box": [
+        81,
+        205,
+        570,
+        263
+       ],
+       "qty_box": [
+        882,
+        224,
+        993,
+        249
+       ],
+       "low": [],
+       "review": "missing_quantity",
+       "truth_row": 1,
+       "verdict": "review"
+      },
+      {
+       "row": 2,
+       "text": "cable ties 200mm black | 2 bags",
+       "item_box": [
+        80,
+        296,
+        437,
+        330
+       ],
+       "qty_box": [
+        881,
+        305,
+        980,
+        335
+       ],
+       "low": [],
+       "sku": "CT-200-BK",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "tape 19mm red | 6 roms",
+       "item_box": [
+        80,
+        366,
+        313,
+        418
+       ],
+       "qty_box": [
+        880,
+        386,
+        969,
+        409
+       ],
+       "low": [],
+       "review": "missing_quantity",
+       "truth_row": 3,
+       "verdict": "review"
+      },
+      {
+       "row": 4,
+       "text": "M8 flat washers | 150",
+       "item_box": [
+        82,
+        431,
+        316,
+        501
+       ],
+       "qty_box": [
+        883,
+        465,
+        936,
+        489
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "drill bits 1Omm | 5",
+       "item_box": [
+        80,
+        545,
+        306,
+        569
+       ],
+       "qty_box": [
+        881,
+        544,
+        897,
+        569
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 5,
+       "verdict": "review"
+      },
+      {
+       "row": 6,
+       "text": "nitrile gloves medium | 2 boxes",
+       "item_box": [
+        82,
+        625,
+        405,
+        655
+       ],
+       "qty_box": [
+        872,
+        621,
+        995,
+        650
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    }
+   }
+  },
+  "H5": {
+   "type": "control_swap",
+   "page": "P6",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 6,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        445.125,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc | 300",
+       "item_box": [
+        80,
+        305,
+        333.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        937,
+        328
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 3,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        80,
+        385,
+        264.0625,
+        408
+       ],
+       "qty_box": [
+        880,
+        385,
+        995.53125,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        80,
+        465,
+        378.0625,
+        494
+       ],
+       "qty_box": [
+        880,
+        466,
+        918,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        80,
+        545,
+        350.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        545,
+        980.53125,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        357.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 1,
+      "review": 1,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 4,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        445.125,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc | 2 boxes",
+       "item_box": [
+        80,
+        305,
+        333.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        385,
+        995.53125,
+        408
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "WRONG ACCEPT",
+       "evidence_ok": false
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 300",
+       "item_box": [
+        80,
+        385,
+        264.0625,
+        408
+       ],
+       "qty_box": [
+        880,
+        306,
+        937,
+        328
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 3,
+       "verdict": "review"
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        80,
+        465,
+        378.0625,
+        494
+       ],
+       "qty_box": [
+        880,
+        466,
+        918,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        80,
+        545,
+        350.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        545,
+        980.53125,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        357.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 0,
+      "read_right_but_reviewed": 1
+     },
+     "info": {
+      "angle": 0.07
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        442,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc | 300",
+       "item_box": [
+        83,
+        305,
+        331,
+        328
+       ],
+       "qty_box": [
+        882,
+        306,
+        935,
+        328
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 3,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        83,
+        385,
+        263,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        994,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        82,
+        465,
+        376,
+        494
+       ],
+       "qty_box": [
+        883,
+        466,
+        915,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        82,
+        545,
+        347,
+        568
+       ],
+       "qty_box": [
+        881,
+        545,
+        979,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        356,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [
+        "4mm2"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 6,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        442,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        83,
+        385,
+        263,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        994,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8x40 bolts zinc | 300",
+       "item_box": [
+        83,
+        305,
+        331,
+        328
+       ],
+       "qty_box": [
+        882,
+        306,
+        935,
+        328
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 3,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        82,
+        465,
+        376,
+        494
+       ],
+       "qty_box": [
+        883,
+        466,
+        915,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        82,
+        545,
+        347,
+        568
+       ],
+       "qty_box": [
+        881,
+        545,
+        979,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        356,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    }
+   }
+  },
+  "H6": {
+   "type": "clean",
+   "page": "P6",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 6,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        445.125,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc | 300",
+       "item_box": [
+        80,
+        305,
+        333.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        937,
+        328
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 3,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        80,
+        385,
+        264.0625,
+        408
+       ],
+       "qty_box": [
+        880,
+        385,
+        995.53125,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        80,
+        465,
+        378.0625,
+        494
+       ],
+       "qty_box": [
+        880,
+        466,
+        918,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        80,
+        545,
+        350.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        545,
+        980.53125,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        357.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 6,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        445.125,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc | 300",
+       "item_box": [
+        80,
+        305,
+        333.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        937,
+        328
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 3,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        80,
+        385,
+        264.0625,
+        408
+       ],
+       "qty_box": [
+        880,
+        385,
+        995.53125,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        80,
+        465,
+        378.0625,
+        494
+       ],
+       "qty_box": [
+        880,
+        466,
+        918,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        80,
+        545,
+        350.0625,
+        568
+       ],
+       "qty_box": [
+        880,
+        545,
+        980.53125,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        357.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 0,
+      "read_right_but_reviewed": 1
+     },
+     "info": {
+      "angle": 0.07
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        442,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc | 300",
+       "item_box": [
+        83,
+        305,
+        331,
+        328
+       ],
+       "qty_box": [
+        882,
+        306,
+        935,
+        328
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 3,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        83,
+        385,
+        263,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        994,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        82,
+        465,
+        376,
+        494
+       ],
+       "qty_box": [
+        883,
+        466,
+        915,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        82,
+        545,
+        347,
+        568
+       ],
+       "qty_box": [
+        881,
+        545,
+        979,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        356,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [
+        "4mm2"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 6,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex nut M10 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        442,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8x40 bolts zinc | 300",
+       "item_box": [
+        83,
+        305,
+        331,
+        328
+       ],
+       "qty_box": [
+        882,
+        306,
+        935,
+        328
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 3,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts | 2 boxes",
+       "item_box": [
+        83,
+        385,
+        263,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        994,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses clear | 12",
+       "item_box": [
+        82,
+        465,
+        376,
+        494
+       ],
+       "qty_box": [
+        883,
+        466,
+        915,
+        488
+       ],
+       "low": [],
+       "sku": "SG-CLR",
+       "qty": 12,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "cable ties 300mm | 4 bags",
+       "item_box": [
+        82,
+        545,
+        347,
+        568
+       ],
+       "qty_box": [
+        881,
+        545,
+        979,
+        574
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 4,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 4mm2 black | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        356,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "by_type": {
+  "known/rows": {
+   "clean": {
+    "rows": 12,
+    "correct_accept": 11,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 11,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "faint": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "rotated": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "poor": {
+    "rows": 6,
+    "correct_accept": 4,
+    "wrong_accept": 0,
+    "review": 2,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 4,
+    "needed_review": 2,
+    "read_right_but_reviewed": 0
+   },
+   "control_swap": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 6,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   }
+  },
+  "known/order": {
+   "clean": {
+    "rows": 12,
+    "correct_accept": 11,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 11,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "faint": {
+    "rows": 6,
+    "correct_accept": 1,
+    "wrong_accept": 1,
+    "review": 4,
+    "unneeded_review": 4,
+    "accepts_with_right_evidence": 1,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   },
+   "rotated": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "poor": {
+    "rows": 6,
+    "correct_accept": 4,
+    "wrong_accept": 1,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "control_swap": {
+    "rows": 6,
+    "correct_accept": 4,
+    "wrong_accept": 1,
+    "review": 1,
+    "unneeded_review": 1,
+    "accepts_with_right_evidence": 4,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   }
+  },
+  "tesseract/rows": {
+   "clean": {
+    "rows": 12,
+    "correct_accept": 9,
+    "wrong_accept": 0,
+    "review": 3,
+    "unneeded_review": 2,
+    "accepts_with_right_evidence": 9,
+    "needed_review": 1,
+    "read_right_but_reviewed": 2
+   },
+   "faint": {
+    "rows": 6,
+    "correct_accept": 4,
+    "wrong_accept": 0,
+    "review": 2,
+    "unneeded_review": 1,
+    "accepts_with_right_evidence": 4,
+    "needed_review": 1,
+    "read_right_but_reviewed": 1
+   },
+   "rotated": {
+    "rows": 6,
+    "correct_accept": 3,
+    "wrong_accept": 0,
+    "review": 3,
+    "unneeded_review": 2,
+    "accepts_with_right_evidence": 3,
+    "needed_review": 1,
+    "read_right_but_reviewed": 1
+   },
+   "poor": {
+    "rows": 6,
+    "correct_accept": 0,
+    "wrong_accept": 0,
+    "review": 6,
+    "unneeded_review": 4,
+    "accepts_with_right_evidence": 0,
+    "needed_review": 2,
+    "read_right_but_reviewed": 2
+   },
+   "control_swap": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 1,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 0,
+    "read_right_but_reviewed": 1
+   }
+  },
+  "tesseract/order": {
+   "clean": {
+    "rows": 12,
+    "correct_accept": 11,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 11,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "faint": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "rotated": {
+    "rows": 6,
+    "correct_accept": 4,
+    "wrong_accept": 0,
+    "review": 2,
+    "unneeded_review": 1,
+    "accepts_with_right_evidence": 4,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "poor": {
+    "rows": 6,
+    "correct_accept": 2,
+    "wrong_accept": 0,
+    "review": 4,
+    "unneeded_review": 2,
+    "accepts_with_right_evidence": 2,
+    "needed_review": 2,
+    "read_right_but_reviewed": 0
+   },
+   "control_swap": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 6,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   }
+  }
+ },
+ "sensitivity": {
+  "0.7": {
+   "known/rows": {
+    "rows": 36,
+    "correct_accept": 31,
+    "wrong_accept": 0,
+    "review": 5,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 31,
+    "needed_review": 5,
+    "read_right_but_reviewed": 0
+   },
+   "tesseract/rows": {
+    "rows": 36,
+    "correct_accept": 24,
+    "wrong_accept": 0,
+    "review": 12,
+    "unneeded_review": 7,
+    "accepts_with_right_evidence": 24,
+    "needed_review": 5,
+    "read_right_but_reviewed": 4
+   }
+  },
+  "0.8": {
+   "known/rows": {
+    "rows": 36,
+    "correct_accept": 31,
+    "wrong_accept": 0,
+    "review": 5,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 31,
+    "needed_review": 5,
+    "read_right_but_reviewed": 0
+   },
+   "tesseract/rows": {
+    "rows": 36,
+    "correct_accept": 21,
+    "wrong_accept": 0,
+    "review": 15,
+    "unneeded_review": 10,
+    "accepts_with_right_evidence": 21,
+    "needed_review": 5,
+    "read_right_but_reviewed": 7
+   }
+  },
+  "0.9": {
+   "known/rows": {
+    "rows": 36,
+    "correct_accept": 31,
+    "wrong_accept": 0,
+    "review": 5,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 31,
+    "needed_review": 5,
+    "read_right_but_reviewed": 0
+   },
+   "tesseract/rows": {
+    "rows": 36,
+    "correct_accept": 20,
+    "wrong_accept": 0,
+    "review": 16,
+    "unneeded_review": 11,
+    "accepts_with_right_evidence": 20,
+    "needed_review": 5,
+    "read_right_but_reviewed": 8
+   }
+  }
+ }
+}
