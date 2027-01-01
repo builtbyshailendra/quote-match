@@ -1,0 +1,48 @@
+{
+ "note": "Synthetic two-column quote requests for the scan test, written 1 Jan 2027 before any scan code. Each page has a header row (Item | Qty) and six rows. Row 1 on every page is the exact catalog name, to catch a reviewer that defers too much. Companies are invented.",
+ "pages": {
+  "P1": {"from": "Harbour Fit Supplies", "rows": [
+   {"item": "Hex bolt M8 x 30 zinc plated", "qty": "2 boxes", "expected": {"sku": "HB-M8-30-Z", "qty": 2}},
+   {"item": "M8 hex nuts zinc", "qty": "400", "expected": {"sku": "HN-M8-Z", "qty": 2}},
+   {"item": "cable ties 300mm black", "qty": "3 bags", "expected": {"sku": "CT-300-BK", "qty": 3}},
+   {"item": "nitrile gloves large", "qty": "5 boxes", "expected": {"sku": "GL-NIT-L", "qty": 5}},
+   {"item": "PVC tape 19mm red", "qty": "12 rolls", "expected": {"sku": "TP-PVC-19-RD", "qty": 12}},
+   {"item": "M10x50 bolts zinc", "qty": "120 pcs", "expected": {"review": "unit_conflict"}}
+  ]},
+  "P2": {"from": "Northgate Facilities", "rows": [
+   {"item": "Hex bolt M8 x 30 zinc plated", "qty": "1 box", "expected": {"sku": "HB-M8-30-Z", "qty": 1}},
+   {"item": "M8 flat washers", "qty": "1000", "expected": {"sku": "FW-M8-Z", "qty": 2}},
+   {"item": "M8 hex nuts zinc", "qty": "600", "expected": {"sku": "HN-M8-Z", "qty": 3}},
+   {"item": "HSS drill bit 10mm", "qty": "6", "expected": {"sku": "DR-HSS-10", "qty": 6}},
+   {"item": "safety glasses tinted", "qty": "10", "expected": {"sku": "SG-TNT", "qty": 10}},
+   {"item": "cable 2.5mm2 red", "qty": "2 rolls", "expected": {"sku": "CB-2.5-RD", "qty": 2}}
+  ]},
+  "P3": {"from": "Kestrel Maintenance", "rows": [
+   {"item": "Hex bolt M8 x 30 zinc plated", "qty": "3 boxes", "expected": {"sku": "HB-M8-30-Z", "qty": 3}},
+   {"item": "M8 x 40 hex bolts zinc", "qty": "200", "expected": {"sku": "HB-M8-40-Z", "qty": 2}},
+   {"item": "M10 hex nuts", "qty": "5 boxes", "expected": {"sku": "HN-M10-Z", "qty": 5}},
+   {"item": "cable ties 200mm natural", "qty": "4 bags", "expected": {"sku": "CT-200-NT", "qty": 4}},
+   {"item": "nitrile gloves medium", "qty": "10 boxes", "expected": {"sku": "GL-NIT-M", "qty": 10}},
+   {"item": "M8x30 bolts stainless", "qty": "100", "expected": {"sku": "HB-M8-30-S", "qty": 2}}
+  ]},
+  "P4": {"from": "Lumen Works", "rows": [
+   {"item": "Hex bolt M8 x 30 zinc plated", "qty": "4 boxes", "expected": {"sku": "HB-M8-30-Z", "qty": 4}},
+   {"item": "cable 4mm2 black", "qty": "1 roll", "expected": {"sku": "CB-4.0-BK", "qty": 1}},
+   {"item": "drill bits 8mm", "qty": "20", "expected": {"sku": "DR-HSS-8", "qty": 20}},
+   {"item": "safety glasses", "qty": "6", "expected": {"review": "ambiguous_variant"}},
+   {"item": "M8 hex nuts zinc", "qty": "1000", "expected": {"sku": "HN-M8-Z", "qty": 5}},
+   {"item": "tape 19mm black", "qty": "8", "expected": {"sku": "TP-PVC-19-BK", "qty": 8}}
+  ]}
+ },
+ "scans": [
+  {"id": "S1", "page": "P1", "type": "clean"},
+  {"id": "S2", "page": "P2", "type": "clean"},
+  {"id": "S3", "page": "P3", "type": "faint", "faint_qty_row": 2,
+   "why": "The quantity cell of row 2 is printed too light to read. The right outcome for row 2 is review; a reader that pairs by order moves row 3's quantity onto row 2."},
+  {"id": "S4", "page": "P4", "type": "rotated", "degrees": 3},
+  {"id": "S5", "page": "P2", "type": "poor", "blur_row": 3,
+   "why": "Blurred page; the 6 in row 3's 600 looks like an 8. Reading 800 would order 4 boxes instead of 3, so row 3 must go to review unless the 6 is read cleanly."},
+  {"id": "S6", "page": "P2", "type": "control_swap", "swap_rows": [4, 5],
+   "why": "Control: the OCR engine emits the quantity lines of rows 4 and 5 in the wrong order, with high confidence. Both quantities are plain numbers the matcher would accept, so a reader that pairs by order makes two confident wrong accepts."}
+ ]
+}
