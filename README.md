@@ -1,5 +1,7 @@
 # quote-match
 
+[![tests](https://github.com/builtbyshailendra/quote-match/actions/workflows/tests.yml/badge.svg)](https://github.com/builtbyshailendra/quote-match/actions/workflows/tests.yml)
+
 **A distributor's inside-sales desk gets quote requests like "200 x M8x30 hex bolts zinc". This picks the catalog item and the number of boxes, or sends the line to a person with the reason and the likely items.**
 
 It never prices, quotes or replies to anyone. Every company, address and product here is made up.
