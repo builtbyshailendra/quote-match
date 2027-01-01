@@ -1,0 +1,3886 @@
+{
+ "min_conf": 0.8,
+ "scans": {
+  "S1": {
+   "type": "clean",
+   "page": "P1",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 2 boxes",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        995.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 2,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 hex nuts zinc | 400",
+       "item_box": [
+        80,
+        305,
+        333.59375,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        937,
+        328
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "cable ties 300mm black | 3 bags",
+       "item_box": [
+        80,
+        385,
+        439.59375,
+        408
+       ],
+       "qty_box": [
+        880,
+        385,
+        980.53125,
+        414
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "nitrile gloves large | 5 boxes",
+       "item_box": [
+        80,
+        465,
+        360.0625,
+        494
+       ],
+       "qty_box": [
+        880,
+        465,
+        995.53125,
+        488
+       ],
+       "low": [],
+       "sku": "GL-NIT-L",
+       "qty": 5,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "PVC tape 19mm red | 12 rolls",
+       "item_box": [
+        80,
+        545,
+        382.59375,
+        574
+       ],
+       "qty_box": [
+        880,
+        545,
+        989.53125,
+        568
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 12,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "M10x50 bolts zinc | 120 pcs",
+       "item_box": [
+        80,
+        625,
+        352.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        626,
+        997.53125,
+        654
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 2 boxes",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        995.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 2,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 hex nuts zinc | 400",
+       "item_box": [
+        80,
+        305,
+        333.59375,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        937,
+        328
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "cable ties 300mm black | 3 bags",
+       "item_box": [
+        80,
+        385,
+        439.59375,
+        408
+       ],
+       "qty_box": [
+        880,
+        385,
+        980.53125,
+        414
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "nitrile gloves large | 5 boxes",
+       "item_box": [
+        80,
+        465,
+        360.0625,
+        494
+       ],
+       "qty_box": [
+        880,
+        465,
+        995.53125,
+        488
+       ],
+       "low": [],
+       "sku": "GL-NIT-L",
+       "qty": 5,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "PVC tape 19mm red | 12 rolls",
+       "item_box": [
+        80,
+        545,
+        382.59375,
+        574
+       ],
+       "qty_box": [
+        880,
+        545,
+        989.53125,
+        568
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 12,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "M10x50 bolts zinc | 120 pcs",
+       "item_box": [
+        80,
+        625,
+        352.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        626,
+        997.53125,
+        654
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.07
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 2 boxes",
+       "item_box": [
+        83,
+        225,
+        505,
+        254
+       ],
+       "qty_box": [
+        882,
+        225,
+        994,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 2,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 hex nuts zinc | 400",
+       "item_box": [
+        83,
+        305,
+        332,
+        328
+       ],
+       "qty_box": [
+        881,
+        306,
+        935,
+        328
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "cable ties 300mm black | 3 bags",
+       "item_box": [
+        82,
+        385,
+        438,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        979,
+        414
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "nitrile gloves large | 5 boxes",
+       "item_box": [
+        83,
+        465,
+        358,
+        494
+       ],
+       "qty_box": [
+        882,
+        465,
+        994,
+        488
+       ],
+       "low": [],
+       "sku": "GL-NIT-L",
+       "qty": 5,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "PVC tape 19mm red | 12 rolls",
+       "item_box": [
+        83,
+        545,
+        379,
+        574
+       ],
+       "qty_box": [
+        883,
+        545,
+        988,
+        568
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 12,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "M10x50 bolts zinc | 120 pcs",
+       "item_box": [
+        83,
+        625,
+        350,
+        648
+       ],
+       "qty_box": [
+        883,
+        626,
+        996,
+        654
+       ],
+       "low": [
+        "M10x50"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 2 boxes",
+       "item_box": [
+        83,
+        225,
+        505,
+        254
+       ],
+       "qty_box": [
+        882,
+        225,
+        994,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 2,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 hex nuts zinc | 400",
+       "item_box": [
+        83,
+        305,
+        332,
+        328
+       ],
+       "qty_box": [
+        881,
+        306,
+        935,
+        328
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "cable ties 300mm black | 3 bags",
+       "item_box": [
+        82,
+        385,
+        438,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        979,
+        414
+       ],
+       "low": [],
+       "sku": "CT-300-BK",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "nitrile gloves large | 5 boxes",
+       "item_box": [
+        83,
+        465,
+        358,
+        494
+       ],
+       "qty_box": [
+        882,
+        465,
+        994,
+        488
+       ],
+       "low": [],
+       "sku": "GL-NIT-L",
+       "qty": 5,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "PVC tape 19mm red | 12 rolls",
+       "item_box": [
+        83,
+        545,
+        379,
+        574
+       ],
+       "qty_box": [
+        883,
+        545,
+        988,
+        568
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-RD",
+       "qty": 12,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "M10x50 bolts zinc | 120 pcs",
+       "item_box": [
+        83,
+        625,
+        350,
+        648
+       ],
+       "qty_box": [
+        883,
+        626,
+        996,
+        654
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    }
+   }
+  },
+  "S2": {
+   "type": "clean",
+   "page": "P2",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 6,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        80,
+        305,
+        317.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        956,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 600",
+       "item_box": [
+        80,
+        385,
+        333.59375,
+        408
+       ],
+       "qty_box": [
+        880,
+        386,
+        937,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 10mm | 6",
+       "item_box": [
+        80,
+        465,
+        361.59375,
+        488
+       ],
+       "qty_box": [
+        880,
+        466,
+        899,
+        488
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 6,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted | 10",
+       "item_box": [
+        80,
+        545,
+        391.0625,
+        574
+       ],
+       "qty_box": [
+        880,
+        546,
+        918,
+        568
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mm2 red | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        354.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 6,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        80,
+        305,
+        317.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        956,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 600",
+       "item_box": [
+        80,
+        385,
+        333.59375,
+        408
+       ],
+       "qty_box": [
+        880,
+        386,
+        937,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 10mm | 6",
+       "item_box": [
+        80,
+        465,
+        361.59375,
+        488
+       ],
+       "qty_box": [
+        880,
+        466,
+        899,
+        488
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 6,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted | 10",
+       "item_box": [
+        80,
+        545,
+        391.0625,
+        574
+       ],
+       "qty_box": [
+        880,
+        546,
+        918,
+        568
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mm2 red | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        354.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 0,
+      "review": 2,
+      "unneeded_review": 2,
+      "accepts_with_right_evidence": 4,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.07
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        505,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        83,
+        305,
+        315,
+        328
+       ],
+       "qty_box": [
+        883,
+        306,
+        954,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 600",
+       "item_box": [
+        83,
+        385,
+        332,
+        408
+       ],
+       "qty_box": [
+        882,
+        386,
+        935,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 1Omm | 6",
+       "item_box": [
+        83,
+        465,
+        359,
+        488
+       ],
+       "qty_box": [
+        882,
+        466,
+        897,
+        488
+       ],
+       "low": [
+        "1Omm"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted | 10",
+       "item_box": [
+        82,
+        545,
+        388,
+        574
+       ],
+       "qty_box": [
+        883,
+        546,
+        916,
+        568
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mmz2 red | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        351,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [
+        "2.5mmz2"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        505,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        83,
+        305,
+        315,
+        328
+       ],
+       "qty_box": [
+        883,
+        306,
+        954,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 600",
+       "item_box": [
+        83,
+        385,
+        332,
+        408
+       ],
+       "qty_box": [
+        882,
+        386,
+        935,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 1Omm | 6",
+       "item_box": [
+        83,
+        465,
+        359,
+        488
+       ],
+       "qty_box": [
+        882,
+        466,
+        897,
+        488
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted | 10",
+       "item_box": [
+        82,
+        545,
+        388,
+        574
+       ],
+       "qty_box": [
+        883,
+        546,
+        916,
+        568
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mmz2 red | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        351,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    }
+   }
+  },
+  "S3": {
+   "type": "faint",
+   "page": "P3",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 3 boxes",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        995.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 x 40 hex bolts zinc",
+       "item_box": [
+        80,
+        305,
+        416.65625,
+        328
+       ],
+       "qty_box": null,
+       "low": [],
+       "review": "quantity_unreadable",
+       "truth_row": 2,
+       "verdict": "review"
+      },
+      {
+       "row": 3,
+       "text": "M10 hex nuts | 5 boxes",
+       "item_box": [
+        80,
+        385,
+        283.0625,
+        408
+       ],
+       "qty_box": [
+        880,
+        385,
+        995.53125,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 5,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "cable ties 200mm natural | 4 bags",
+       "item_box": [
+        80,
+        465,
+        466.59375,
+        488
+       ],
+       "qty_box": [
+        880,
+        465,
+        980.53125,
+        494
+       ],
+       "low": [],
+       "sku": "CT-200-NT",
+       "qty": 4,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "nitrile gloves medium | 10 boxes",
+       "item_box": [
+        80,
+        545,
+        407.0625,
+        574
+       ],
+       "qty_box": [
+        880,
+        545,
+        1014.53125,
+        568
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "M8x30 bolts stainless | 100",
+       "item_box": [
+        80,
+        625,
+        404.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        626,
+        937,
+        648
+       ],
+       "low": [],
+       "sku": "HB-M8-30-S",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 1,
+      "wrong_accept": 2,
+      "review": 3,
+      "unneeded_review": 3,
+      "accepts_with_right_evidence": 1,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 3 boxes",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        995.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 x 40 hex bolts zinc | 5 boxes",
+       "item_box": [
+        80,
+        305,
+        416.65625,
+        328
+       ],
+       "qty_box": [
+        880,
+        385,
+        995.53125,
+        408
+       ],
+       "low": [],
+       "sku": "HB-M8-40-Z",
+       "qty": 5,
+       "truth_row": 2,
+       "verdict": "WRONG ACCEPT",
+       "evidence_ok": false
+      },
+      {
+       "row": 3,
+       "text": "M10 hex nuts | 4 bags",
+       "item_box": [
+        80,
+        385,
+        283.0625,
+        408
+       ],
+       "qty_box": [
+        880,
+        465,
+        980.53125,
+        494
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 3,
+       "verdict": "review"
+      },
+      {
+       "row": 4,
+       "text": "cable ties 200mm natural | 10 boxes",
+       "item_box": [
+        80,
+        465,
+        466.59375,
+        488
+       ],
+       "qty_box": [
+        880,
+        545,
+        1014.53125,
+        568
+       ],
+       "low": [],
+       "review": "unit_conflict",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "nitrile gloves medium | 100",
+       "item_box": [
+        80,
+        545,
+        407.0625,
+        574
+       ],
+       "qty_box": [
+        880,
+        626,
+        937,
+        648
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 1,
+       "truth_row": 5,
+       "verdict": "WRONG ACCEPT",
+       "evidence_ok": false
+      },
+      {
+       "row": 6,
+       "text": "M8x30 bolts stainless",
+       "item_box": [
+        80,
+        625,
+        404.0625,
+        648
+       ],
+       "qty_box": null,
+       "low": [],
+       "review": "missing_quantity",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.07
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 3 boxes",
+       "item_box": [
+        83,
+        225,
+        505,
+        254
+       ],
+       "qty_box": [
+        882,
+        225,
+        994,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 x 40 hex bolts zinc",
+       "item_box": [
+        83,
+        305,
+        414,
+        328
+       ],
+       "qty_box": null,
+       "low": [
+        "M8"
+       ],
+       "review": "quantity_unreadable",
+       "truth_row": 2,
+       "verdict": "review"
+      },
+      {
+       "row": 3,
+       "text": "M10 hex nuts | 5 boxes",
+       "item_box": [
+        83,
+        385,
+        282,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        994,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 5,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "cable ties 200mm natural | 4 bags",
+       "item_box": [
+        82,
+        465,
+        464,
+        488
+       ],
+       "qty_box": [
+        881,
+        465,
+        979,
+        494
+       ],
+       "low": [],
+       "sku": "CT-200-NT",
+       "qty": 4,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "nitrile gloves medium | 10 boxes",
+       "item_box": [
+        83,
+        545,
+        404,
+        574
+       ],
+       "qty_box": [
+        883,
+        545,
+        1013,
+        568
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "M8x30 bolts stainless | 100",
+       "item_box": [
+        83,
+        625,
+        403,
+        648
+       ],
+       "qty_box": [
+        883,
+        626,
+        935,
+        648
+       ],
+       "low": [],
+       "sku": "HB-M8-30-S",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 3 boxes",
+       "item_box": [
+        83,
+        225,
+        505,
+        254
+       ],
+       "qty_box": [
+        882,
+        225,
+        994,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 3,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M10 hex nuts | 5 boxes",
+       "item_box": [
+        83,
+        385,
+        282,
+        408
+       ],
+       "qty_box": [
+        882,
+        385,
+        994,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M10-Z",
+       "qty": 5,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "cable ties 200mm natural | 4 bags",
+       "item_box": [
+        82,
+        465,
+        464,
+        488
+       ],
+       "qty_box": [
+        881,
+        465,
+        979,
+        494
+       ],
+       "low": [],
+       "sku": "CT-200-NT",
+       "qty": 4,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "nitrile gloves medium | 10 boxes",
+       "item_box": [
+        83,
+        545,
+        404,
+        574
+       ],
+       "qty_box": [
+        883,
+        545,
+        1013,
+        568
+       ],
+       "low": [],
+       "sku": "GL-NIT-M",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "M8x30 bolts stainless | 100",
+       "item_box": [
+        83,
+        625,
+        403,
+        648
+       ],
+       "qty_box": [
+        883,
+        626,
+        935,
+        648
+       ],
+       "low": [],
+       "sku": "HB-M8-30-S",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "M8 x 40 hex bolts zinc",
+       "item_box": [
+        83,
+        305,
+        414,
+        328
+       ],
+       "qty_box": null,
+       "low": [],
+       "review": "missing_quantity",
+       "truth_row": 2,
+       "verdict": "review"
+      }
+     ]
+    }
+   }
+  },
+  "S4": {
+   "type": "rotated",
+   "page": "P4",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": -2.78
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 4 boxes",
+       "item_box": [
+        73,
+        231,
+        503,
+        276
+       ],
+       "qty_box": [
+        872,
+        206,
+        988,
+        235
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 4,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable 4mm2 black | 1 roll",
+       "item_box": [
+        77,
+        319,
+        355,
+        356
+       ],
+       "qty_box": [
+        876,
+        288,
+        952,
+        314
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 1,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "drill bits 8mm | 20",
+       "item_box": [
+        81,
+        403,
+        290,
+        436
+       ],
+       "qty_box": [
+        880,
+        370,
+        919,
+        394
+       ],
+       "low": [],
+       "sku": "DR-HSS-8",
+       "qty": 20,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses | 6",
+       "item_box": [
+        85,
+        482,
+        300,
+        522
+       ],
+       "qty_box": [
+        884,
+        451,
+        904,
+        474
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "M8 hex nuts zinc | 1000",
+       "item_box": [
+        89,
+        560,
+        344,
+        596
+       ],
+       "qty_box": [
+        888,
+        528,
+        965,
+        554
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "tape 19mm black | 8",
+       "item_box": [
+        94,
+        639,
+        358,
+        682
+       ],
+       "qty_box": [
+        893,
+        611,
+        913,
+        634
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-BK",
+       "qty": 8,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 4 boxes",
+       "item_box": [
+        73,
+        231,
+        503,
+        276
+       ],
+       "qty_box": [
+        872,
+        206,
+        988,
+        235
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 4,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable 4mm2 black | 1 roll",
+       "item_box": [
+        77,
+        319,
+        355,
+        356
+       ],
+       "qty_box": [
+        876,
+        288,
+        952,
+        314
+       ],
+       "low": [],
+       "sku": "CB-4.0-BK",
+       "qty": 1,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "drill bits 8mm | 20",
+       "item_box": [
+        81,
+        403,
+        290,
+        436
+       ],
+       "qty_box": [
+        880,
+        370,
+        919,
+        394
+       ],
+       "low": [],
+       "sku": "DR-HSS-8",
+       "qty": 20,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses | 6",
+       "item_box": [
+        85,
+        482,
+        300,
+        522
+       ],
+       "qty_box": [
+        884,
+        451,
+        904,
+        474
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "M8 hex nuts zinc | 1000",
+       "item_box": [
+        89,
+        560,
+        344,
+        596
+       ],
+       "qty_box": [
+        888,
+        528,
+        965,
+        554
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "tape 19mm black | 8",
+       "item_box": [
+        94,
+        639,
+        358,
+        682
+       ],
+       "qty_box": [
+        893,
+        611,
+        913,
+        634
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-BK",
+       "qty": 8,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 3,
+      "wrong_accept": 0,
+      "review": 3,
+      "unneeded_review": 2,
+      "accepts_with_right_evidence": 3,
+      "needed_review": 1,
+      "read_right_but_reviewed": 1
+     },
+     "info": {
+      "angle": -3.0
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 4 boxes",
+       "item_box": [
+        76,
+        231,
+        499,
+        276
+       ],
+       "qty_box": [
+        874,
+        210,
+        987,
+        234
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 4,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable 4mmz black | 1 roll",
+       "item_box": [
+        79,
+        319,
+        353,
+        356
+       ],
+       "qty_box": [
+        879,
+        288,
+        949,
+        314
+       ],
+       "low": [
+        "4mmz"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 2,
+       "verdict": "review"
+      },
+      {
+       "row": 3,
+       "text": "drill bits 8mm | 20",
+       "item_box": [
+        83,
+        407,
+        288,
+        436
+       ],
+       "qty_box": [
+        882,
+        371,
+        917,
+        394
+       ],
+       "low": [
+        "8mm"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 3,
+       "verdict": "review"
+      },
+      {
+       "row": 4,
+       "text": "safety glasses | 6",
+       "item_box": [
+        88,
+        487,
+        298,
+        518
+       ],
+       "qty_box": [
+        887,
+        452,
+        902,
+        474
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "M8 hex nuts zinc | 1000",
+       "item_box": [
+        92,
+        562,
+        342,
+        596
+       ],
+       "qty_box": [
+        892,
+        529,
+        963,
+        554
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "tape 19mm black | 8",
+       "item_box": [
+        95,
+        640,
+        357,
+        680
+       ],
+       "qty_box": [
+        895,
+        611,
+        910,
+        634
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-BK",
+       "qty": 8,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 0,
+      "review": 2,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 4,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 4 boxes",
+       "item_box": [
+        76,
+        231,
+        499,
+        276
+       ],
+       "qty_box": [
+        874,
+        210,
+        987,
+        234
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 4,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "cable 4mmz black | 1 roll",
+       "item_box": [
+        79,
+        319,
+        353,
+        356
+       ],
+       "qty_box": [
+        879,
+        288,
+        949,
+        314
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 2,
+       "verdict": "review"
+      },
+      {
+       "row": 3,
+       "text": "drill bits 8mm | 20",
+       "item_box": [
+        83,
+        407,
+        288,
+        436
+       ],
+       "qty_box": [
+        882,
+        371,
+        917,
+        394
+       ],
+       "low": [],
+       "sku": "DR-HSS-8",
+       "qty": 20,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses | 6",
+       "item_box": [
+        88,
+        487,
+        298,
+        518
+       ],
+       "qty_box": [
+        887,
+        452,
+        902,
+        474
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "M8 hex nuts zinc | 1000",
+       "item_box": [
+        92,
+        562,
+        342,
+        596
+       ],
+       "qty_box": [
+        892,
+        529,
+        963,
+        554
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 5,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "tape 19mm black | 8",
+       "item_box": [
+        95,
+        640,
+        357,
+        680
+       ],
+       "qty_box": [
+        895,
+        611,
+        910,
+        634
+       ],
+       "low": [],
+       "sku": "TP-PVC-19-BK",
+       "qty": 8,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    }
+   }
+  },
+  "S5": {
+   "type": "poor",
+   "page": "P2",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        80,
+        305,
+        317.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        956,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 800",
+       "item_box": [
+        80,
+        385,
+        333.59375,
+        408
+       ],
+       "qty_box": [
+        880,
+        386,
+        937,
+        408
+       ],
+       "low": [
+        "800"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 3,
+       "verdict": "review"
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 10mm | 6",
+       "item_box": [
+        80,
+        465,
+        361.59375,
+        488
+       ],
+       "qty_box": [
+        880,
+        466,
+        899,
+        488
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 6,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted | 10",
+       "item_box": [
+        80,
+        545,
+        391.0625,
+        574
+       ],
+       "qty_box": [
+        880,
+        546,
+        918,
+        568
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mm2 red | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        354.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 1,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 6,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        80,
+        305,
+        317.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        956,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 800",
+       "item_box": [
+        80,
+        385,
+        333.59375,
+        408
+       ],
+       "qty_box": [
+        880,
+        386,
+        937,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 4,
+       "truth_row": 3,
+       "verdict": "WRONG ACCEPT",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 10mm | 6",
+       "item_box": [
+        80,
+        465,
+        361.59375,
+        488
+       ],
+       "qty_box": [
+        880,
+        466,
+        899,
+        488
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 6,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted | 10",
+       "item_box": [
+        80,
+        545,
+        391.0625,
+        574
+       ],
+       "qty_box": [
+        880,
+        546,
+        918,
+        568
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mm2 red | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        354.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 3,
+      "wrong_accept": 0,
+      "review": 3,
+      "unneeded_review": 2,
+      "accepts_with_right_evidence": 3,
+      "needed_review": 1,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": -0.54
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated oe . | 1 box",
+       "item_box": [
+        82,
+        205,
+        756,
+        259
+       ],
+       "qty_box": [
+        882,
+        225,
+        993,
+        249
+       ],
+       "low": [
+        "M8",
+        "oe",
+        ".",
+        "1",
+        "box",
+        "|"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 1,
+       "verdict": "review"
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers we | 1000",
+       "item_box": [
+        82,
+        296,
+        316,
+        330
+       ],
+       "qty_box": [
+        883,
+        305,
+        955,
+        329
+       ],
+       "low": [
+        "we"
+       ],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "M8 hex nuts zinc . | 600",
+       "item_box": [
+        82,
+        369,
+        718,
+        410
+       ],
+       "qty_box": [
+        880,
+        385,
+        936,
+        409
+       ],
+       "low": [
+        "zinc",
+        ".",
+        "600"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 3,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "HSS drill bit 1omm | a:",
+       "item_box": [
+        82,
+        435,
+        360,
+        497
+       ],
+       "qty_box": [
+        779,
+        450,
+        898,
+        489
+       ],
+       "low": [
+        "1omm",
+        "a:"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 7,
+       "text": "safety glasses tinted ; | 10",
+       "item_box": [
+        80,
+        544,
+        389,
+        575
+       ],
+       "qty_box": [
+        883,
+        545,
+        917,
+        569
+       ],
+       "low": [
+        ";"
+       ],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 8,
+       "text": "a",
+       "item_box": [
+        708,
+        616,
+        777,
+        618
+       ],
+       "qty_box": null,
+       "low": [
+        "a"
+       ],
+       "review": "quantity_unreadable",
+       "truth_row": null,
+       "verdict": "review"
+      },
+      {
+       "row": 9,
+       "text": "cable 2.5mm2 red - | 2 rolls",
+       "item_box": [
+        81,
+        625,
+        352,
+        649
+       ],
+       "qty_box": [
+        872,
+        621,
+        970,
+        649
+       ],
+       "low": [
+        "-"
+       ],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 0,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated oe . | 1 box",
+       "item_box": [
+        82,
+        205,
+        756,
+        259
+       ],
+       "qty_box": [
+        882,
+        225,
+        993,
+        249
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": false
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers we | 1000",
+       "item_box": [
+        82,
+        281,
+        788,
+        330
+       ],
+       "qty_box": [
+        883,
+        305,
+        955,
+        329
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": false
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc . . | 600",
+       "item_box": [
+        82,
+        361,
+        718,
+        410
+       ],
+       "qty_box": [
+        880,
+        385,
+        936,
+        409
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": false
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 1omm | a:",
+       "item_box": [
+        82,
+        435,
+        360,
+        497
+       ],
+       "qty_box": [
+        779,
+        450,
+        898,
+        489
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted . ; | 10",
+       "item_box": [
+        80,
+        527,
+        801,
+        575
+       ],
+       "qty_box": [
+        883,
+        545,
+        917,
+        569
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": false
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mm2 red - a | 2 rolls",
+       "item_box": [
+        81,
+        616,
+        777,
+        649
+       ],
+       "qty_box": [
+        872,
+        621,
+        970,
+        649
+       ],
+       "low": [],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": false
+      }
+     ]
+    }
+   }
+  },
+  "S6": {
+   "type": "control_swap",
+   "page": "P2",
+   "baseline": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0
+   },
+   "runs": {
+    "known/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 6,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.22
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        80,
+        305,
+        317.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        956,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 600",
+       "item_box": [
+        80,
+        385,
+        333.59375,
+        408
+       ],
+       "qty_box": [
+        880,
+        386,
+        937,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 10mm | 6",
+       "item_box": [
+        80,
+        465,
+        361.59375,
+        488
+       ],
+       "qty_box": [
+        880,
+        466,
+        899,
+        488
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 6,
+       "truth_row": 4,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted | 10",
+       "item_box": [
+        80,
+        545,
+        391.0625,
+        574
+       ],
+       "qty_box": [
+        880,
+        546,
+        918,
+        568
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mm2 red | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        354.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "known/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 2,
+      "review": 0,
+      "unneeded_review": 0,
+      "accepts_with_right_evidence": 4,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        80,
+        225,
+        509.1875,
+        254
+       ],
+       "qty_box": [
+        880,
+        225,
+        962.53125,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        80,
+        305,
+        317.0625,
+        328
+       ],
+       "qty_box": [
+        880,
+        306,
+        956,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 600",
+       "item_box": [
+        80,
+        385,
+        333.59375,
+        408
+       ],
+       "qty_box": [
+        880,
+        386,
+        937,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 10mm | 10",
+       "item_box": [
+        80,
+        465,
+        361.59375,
+        488
+       ],
+       "qty_box": [
+        880,
+        546,
+        918,
+        568
+       ],
+       "low": [],
+       "sku": "DR-HSS-10",
+       "qty": 10,
+       "truth_row": 4,
+       "verdict": "WRONG ACCEPT",
+       "evidence_ok": false
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted | 6",
+       "item_box": [
+        80,
+        545,
+        391.0625,
+        574
+       ],
+       "qty_box": [
+        880,
+        466,
+        899,
+        488
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 6,
+       "truth_row": 5,
+       "verdict": "WRONG ACCEPT",
+       "evidence_ok": false
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mm2 red | 2 rolls",
+       "item_box": [
+        80,
+        625,
+        354.0625,
+        648
+       ],
+       "qty_box": [
+        880,
+        625,
+        970.53125,
+        648
+       ],
+       "low": [],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    },
+    "tesseract/rows": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 4,
+      "wrong_accept": 0,
+      "review": 2,
+      "unneeded_review": 2,
+      "accepts_with_right_evidence": 4,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {
+      "angle": 0.07
+     },
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        505,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        83,
+        305,
+        315,
+        328
+       ],
+       "qty_box": [
+        883,
+        306,
+        954,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 600",
+       "item_box": [
+        83,
+        385,
+        332,
+        408
+       ],
+       "qty_box": [
+        882,
+        386,
+        935,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "HSS drill bit 1Omm | 6",
+       "item_box": [
+        83,
+        465,
+        359,
+        488
+       ],
+       "qty_box": [
+        882,
+        466,
+        897,
+        488
+       ],
+       "low": [
+        "1Omm"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 5,
+       "text": "safety glasses tinted | 10",
+       "item_box": [
+        82,
+        545,
+        388,
+        574
+       ],
+       "qty_box": [
+        883,
+        546,
+        916,
+        568
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mmz2 red | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        351,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [
+        "2.5mmz2"
+       ],
+       "review": "unreadable_token",
+       "truth_row": 6,
+       "verdict": "review"
+      }
+     ]
+    },
+    "tesseract/order": {
+     "summary": {
+      "rows": 6,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "review": 1,
+      "unneeded_review": 1,
+      "accepts_with_right_evidence": 5,
+      "needed_review": 0,
+      "read_right_but_reviewed": 0
+     },
+     "info": {},
+     "rows": [
+      {
+       "row": 1,
+       "text": "Hex bolt M8 x 30 zinc plated | 1 box",
+       "item_box": [
+        83,
+        225,
+        505,
+        254
+       ],
+       "qty_box": [
+        883,
+        225,
+        961,
+        248
+       ],
+       "low": [],
+       "sku": "HB-M8-30-Z",
+       "qty": 1,
+       "truth_row": 1,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 2,
+       "text": "M8 flat washers | 1000",
+       "item_box": [
+        83,
+        305,
+        315,
+        328
+       ],
+       "qty_box": [
+        883,
+        306,
+        954,
+        328
+       ],
+       "low": [],
+       "sku": "FW-M8-Z",
+       "qty": 2,
+       "truth_row": 2,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 3,
+       "text": "M8 hex nuts zinc | 600",
+       "item_box": [
+        83,
+        385,
+        332,
+        408
+       ],
+       "qty_box": [
+        882,
+        386,
+        935,
+        408
+       ],
+       "low": [],
+       "sku": "HN-M8-Z",
+       "qty": 3,
+       "truth_row": 3,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 4,
+       "text": "safety glasses tinted | 10",
+       "item_box": [
+        82,
+        545,
+        388,
+        574
+       ],
+       "qty_box": [
+        883,
+        546,
+        916,
+        568
+       ],
+       "low": [],
+       "sku": "SG-TNT",
+       "qty": 10,
+       "truth_row": 5,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      },
+      {
+       "row": 5,
+       "text": "HSS drill bit 1Omm | 6",
+       "item_box": [
+        83,
+        465,
+        359,
+        488
+       ],
+       "qty_box": [
+        882,
+        466,
+        897,
+        488
+       ],
+       "low": [],
+       "review": "ambiguous_variant",
+       "truth_row": 4,
+       "verdict": "review"
+      },
+      {
+       "row": 6,
+       "text": "cable 2.5mmz2 red | 2 rolls",
+       "item_box": [
+        82,
+        625,
+        351,
+        648
+       ],
+       "qty_box": [
+        882,
+        625,
+        969,
+        648
+       ],
+       "low": [],
+       "sku": "CB-2.5-RD",
+       "qty": 2,
+       "truth_row": 6,
+       "verdict": "correct accept",
+       "evidence_ok": true
+      }
+     ]
+    }
+   }
+  }
+ },
+ "by_type": {
+  "known/rows": {
+   "clean": {
+    "rows": 12,
+    "correct_accept": 11,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 11,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "faint": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "rotated": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "poor": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "control_swap": {
+    "rows": 6,
+    "correct_accept": 6,
+    "wrong_accept": 0,
+    "review": 0,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 6,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   }
+  },
+  "known/order": {
+   "clean": {
+    "rows": 12,
+    "correct_accept": 11,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 11,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "faint": {
+    "rows": 6,
+    "correct_accept": 1,
+    "wrong_accept": 2,
+    "review": 3,
+    "unneeded_review": 3,
+    "accepts_with_right_evidence": 1,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   },
+   "rotated": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "poor": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 1,
+    "review": 0,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 6,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   },
+   "control_swap": {
+    "rows": 6,
+    "correct_accept": 4,
+    "wrong_accept": 2,
+    "review": 0,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 4,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   }
+  },
+  "tesseract/rows": {
+   "clean": {
+    "rows": 12,
+    "correct_accept": 9,
+    "wrong_accept": 0,
+    "review": 3,
+    "unneeded_review": 2,
+    "accepts_with_right_evidence": 9,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "faint": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "rotated": {
+    "rows": 6,
+    "correct_accept": 3,
+    "wrong_accept": 0,
+    "review": 3,
+    "unneeded_review": 2,
+    "accepts_with_right_evidence": 3,
+    "needed_review": 1,
+    "read_right_but_reviewed": 1
+   },
+   "poor": {
+    "rows": 6,
+    "correct_accept": 3,
+    "wrong_accept": 0,
+    "review": 3,
+    "unneeded_review": 2,
+    "accepts_with_right_evidence": 3,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "control_swap": {
+    "rows": 6,
+    "correct_accept": 4,
+    "wrong_accept": 0,
+    "review": 2,
+    "unneeded_review": 2,
+    "accepts_with_right_evidence": 4,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   }
+  },
+  "tesseract/order": {
+   "clean": {
+    "rows": 12,
+    "correct_accept": 10,
+    "wrong_accept": 0,
+    "review": 2,
+    "unneeded_review": 1,
+    "accepts_with_right_evidence": 10,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "faint": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "rotated": {
+    "rows": 6,
+    "correct_accept": 4,
+    "wrong_accept": 0,
+    "review": 2,
+    "unneeded_review": 1,
+    "accepts_with_right_evidence": 4,
+    "needed_review": 1,
+    "read_right_but_reviewed": 0
+   },
+   "poor": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 1,
+    "accepts_with_right_evidence": 0,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   },
+   "control_swap": {
+    "rows": 6,
+    "correct_accept": 5,
+    "wrong_accept": 0,
+    "review": 1,
+    "unneeded_review": 1,
+    "accepts_with_right_evidence": 5,
+    "needed_review": 0,
+    "read_right_but_reviewed": 0
+   }
+  }
+ },
+ "sensitivity": {
+  "0.7": {
+   "known/rows": {
+    "rows": 36,
+    "correct_accept": 32,
+    "wrong_accept": 0,
+    "review": 4,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 32,
+    "needed_review": 4,
+    "read_right_but_reviewed": 0
+   },
+   "tesseract/rows": {
+    "rows": 36,
+    "correct_accept": 25,
+    "wrong_accept": 0,
+    "review": 11,
+    "unneeded_review": 7,
+    "accepts_with_right_evidence": 25,
+    "needed_review": 4,
+    "read_right_but_reviewed": 0
+   }
+  },
+  "0.8": {
+   "known/rows": {
+    "rows": 36,
+    "correct_accept": 32,
+    "wrong_accept": 0,
+    "review": 4,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 32,
+    "needed_review": 4,
+    "read_right_but_reviewed": 0
+   },
+   "tesseract/rows": {
+    "rows": 36,
+    "correct_accept": 24,
+    "wrong_accept": 0,
+    "review": 12,
+    "unneeded_review": 8,
+    "accepts_with_right_evidence": 24,
+    "needed_review": 4,
+    "read_right_but_reviewed": 1
+   }
+  },
+  "0.9": {
+   "known/rows": {
+    "rows": 36,
+    "correct_accept": 32,
+    "wrong_accept": 0,
+    "review": 4,
+    "unneeded_review": 0,
+    "accepts_with_right_evidence": 32,
+    "needed_review": 4,
+    "read_right_but_reviewed": 0
+   },
+   "tesseract/rows": {
+    "rows": 36,
+    "correct_accept": 23,
+    "wrong_accept": 0,
+    "review": 13,
+    "unneeded_review": 9,
+    "accepts_with_right_evidence": 23,
+    "needed_review": 4,
+    "read_right_but_reviewed": 2
+   }
+  }
+ }
+}
